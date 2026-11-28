@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.cosmetics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerEntityRendererMixin", "PlayerEntityRenderStateMixin", "PlayerEntityModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "cosmetics",
+  "version": "0.1.0",
+  "name": "Cosmetics",
+  "description": "Client-side visual cosmetics with a modern menu.",
+  "environment": "client",
+  "mixins": ["cosmetics.mixins.json"],
+  "entrypoints": { "client": ["com.example.cosmetics.CosmeticsClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
